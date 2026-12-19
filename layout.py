@@ -12,7 +12,7 @@ from phonekit.ui import LP, panel
 
 ICON = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'icon.png')
 app = App(name='FruitDoom', slug='fruitdoom', glyph='APP_ICON_AI_ASSISTANT_SMALL', icon=ICON if os.path.exists(ICON) else None,
-          version='0.1', author='rigid94',
+          version='0.1.1', author='rigid94',
           description='Doom on the phone, with the free Freedoom levels',
           depiction='FruitDoom plays Doom on the phone: the classic engine (Chocolate Doom by way of doomgeneric) with '
                     'Freedoom: Phase 1, four free episodes and 36 levels, sound effects and music.\n'

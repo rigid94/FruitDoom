@@ -36,8 +36,8 @@ FruitDoom never downloads or includes commercial WADs.
 ## Building
 
 In WSL (Ubuntu 24.04 with clang 18, python3-pil, python3-numpy, the
-[PS5 payload SDK](https://github.com/ps5-payload-dev/sdk) in `/opt/ps5-payload-sdk`), with FruitBasket v0.3.3's
-source next to this folder (`fruitbasket-v0.3.3-official`, or set `FRUITBASKET`):
+[PS5 payload SDK](https://github.com/ps5-payload-dev/sdk) in `/opt/ps5-payload-sdk`), with FruitBasket v0.3.4's
+source next to this folder (`fruitbasket-v0.3.4-official`, or set `FRUITBASKET`):
 
 ```sh
 sh wsl-build.sh test release check
